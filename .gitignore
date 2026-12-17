@@ -1,4 +1,5 @@
-.DS_Store
-.vscode/
 *.o
-library
+*.out
+*.dSYM/
+library_app
+.DS_Store
